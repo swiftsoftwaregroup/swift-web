@@ -1,0 +1,84 @@
+/* Custom top navigation bar */
+.top-nav {
+  background: var(--color-background-primary);
+  border-bottom: 1px solid var(--color-background-border);
+  height: 2.5rem;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-nav-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.top-nav-links a {
+  color: var(--color-foreground-primary);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.top-nav-links a:hover {
+  color: var(--color-brand-primary);
+  text-decoration: underline;
+}
+
+/* Cookie consent banner */
+.cookie-consent {
+  position: fixed;
+  z-index: 100;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  background: var(--color-background-primary);
+  border: 1px solid var(--color-background-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25);
+  font-size: 0.875rem;
+}
+
+.cookie-consent p {
+  margin: 0.5rem 0;
+}
+
+.cookie-consent-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cookie-consent button,
+.cookie-settings {
+  font: inherit;
+  cursor: pointer;
+}
+
+.cookie-consent button {
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--color-brand-primary);
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--color-brand-primary);
+}
+
+.cookie-settings {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-foreground-muted);
+  text-decoration: underline;
+}
+
+/* Hide top nav on mobile (Furo mobile header takes over) */
+@media (max-width: 46em) {
+  .top-nav {
+    display: none;
+  }
+}
